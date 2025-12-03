@@ -193,7 +193,7 @@ services:
         extends:
             file: docker-compose.base.yml
             service: echo_server
-        expose:
+        ports:
             - '18081:18081'
 
     feature-flags:
